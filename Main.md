@@ -1,2 +1,0 @@
-# Aufbau des Projektes
-## Projektdefinition
