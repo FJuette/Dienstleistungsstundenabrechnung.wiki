@@ -3,4 +3,3 @@ Als relationales Datenbankmanagementsystem wird PostgreSql (http://www.postgresq
 Als Webserver wird Tomcat ab Version 7 (http://tomcat.apache.org/) oder Jetty in der aktuellen Version benötigt.
 
 # Einspielen der Anwendung in den Webserver
-
