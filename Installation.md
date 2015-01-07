@@ -13,11 +13,11 @@ Aus 7-Zip können die Dateien direkt geöffnet werden und werden ebenfalls im An
 In der "hibernate.cfg.xml" und "shiro.ini" müssen die Parameter für die Datenbank angepasst werden:
 
 ## Shiro Parameter
-`ds.serverName = localhost`
-`ds.portNumber = 5432`
-`ds.user = postgres`
-`ds.password = passwort`
-`ds.databaseName = DlsVerwaltung`
+`ds.serverName = localhost
+ds.portNumber = 5432
+ds.user = postgres
+ds.password = passwort
+ds.databaseName = DlsVerwaltung`
 
 ## Hibernate Parameter
 `<property name="hibernate.connection.url">jdbc:postgresql://localhost:5432/DlsVerwaltung</property>`
