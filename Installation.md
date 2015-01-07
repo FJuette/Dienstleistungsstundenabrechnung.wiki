@@ -20,6 +20,6 @@ In der "hibernate.cfg.xml" und "shiro.ini" müssen die Parameter für die Datenb
 * ds.databaseName = DlsVerwaltung
 
 ## Hibernate Parameter
-<property name="hibernate.connection.url">jdbc:postgresql://localhost:5432/DlsVerwaltung</property>
-<property name="hibernate.connection.username">postgres</property>
-<property name="hibernate.connection.password">passwort</property>
+* <property name="hibernate.connection.url">jdbc:postgresql://localhost:5432/DlsVerwaltung</property>
+* <property name="hibernate.connection.username">postgres</property>
+* <property name="hibernate.connection.password">passwort</property>
