@@ -8,18 +8,18 @@ Benötigt wird die .war Datei aus dem letzten [Releases](https://github.com/FJue
 Das bereitstellen der Anwendung erfolgt dann beim start des Servers. 
 Der Tomcat bietet auch ein Deployment über die Admintools an.
 Vor dem ersten Start müssen noch 2 Dateien in dem Paket angepasst werden.
-Dazu die *.war-Datei mit 7-Zip öffnen und in den Unterordner **\WEB-INF\classes** navigieren.
+Dazu die *.war-Datei mit 7Zip öffnen und in den Unterordner **\WEB-INF\classes** navigieren.
 Aus 7-Zip können die Dateien direkt geöffnet werden und werden ebenfalls im Anschluss wieder in dem Paket gespeichert.
 In der "hibernate.cfg.xml" und "shiro.ini" müssen die Parameter für die Datenbank angepasst werden:
 
 ## Shiro Parameter
-`ds.serverName = localhost
-ds.portNumber = 5432
-ds.user = postgres
-ds.password = passwort
-ds.databaseName = DlsVerwaltung`
+> ds.serverName = localhost
+> ds.portNumber = 5432
+> ds.user = postgres
+> ds.password = passwort
+> ds.databaseName = DlsVerwaltung
 
 ## Hibernate Parameter
-`<property name="hibernate.connection.url">jdbc:postgresql://localhost:5432/DlsVerwaltung</property>`
-`<property name="hibernate.connection.username">postgres</property>`
-`<property name="hibernate.connection.password">passwort</property>`
+<property name="hibernate.connection.url">jdbc:postgresql://localhost:5432/DlsVerwaltung</property>
+<property name="hibernate.connection.username">postgres</property>
+<property name="hibernate.connection.password">passwort</property>
