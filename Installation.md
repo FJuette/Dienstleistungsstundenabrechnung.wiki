@@ -14,6 +14,7 @@ In der "hibernate.cfg.xml" und "shiro.ini" müssen die Parameter für die Datenb
 
 ## Shiro Parameter
 > ds.serverName = localhost
+
 > ds.portNumber = 5432
 > ds.user = postgres
 > ds.password = passwort
