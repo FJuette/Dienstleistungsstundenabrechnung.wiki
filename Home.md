@@ -4,8 +4,5 @@
 
 ***
 
-Zum initialen testen empfehle ich die "Portable Version", welche ein "All in One" Paket ist sich aber nicht für produktive Umgebungen eignet.
-Für den produktiven Einsatz empfielt sich die vollständige Installation der benötigen Komponenten.
-
-### [Portable Version](https://github.com/FJuette/Dienstleistungsstundenabrechnung/wiki/Portable-Version)
-### [Installation](https://github.com/FJuette/Dienstleistungsstundenabrechnung/wiki/Installation)
+Zum initialen testen empfehle ich die [Portable Version](https://github.com/FJuette/Dienstleistungsstundenabrechnung/wiki/Portable-Version), welche ein "All in One" Paket ist sich aber nicht für produktive Umgebungen eignet.
+Für den produktiven Einsatz empfielt sich die vollständige [Installation](https://github.com/FJuette/Dienstleistungsstundenabrechnung/wiki/Installation) der benötigen Komponenten.
