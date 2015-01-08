@@ -1,5 +1,12 @@
-# Portable Version
-Für einen ersten Test der Anwendung gibt es ein vollständiges Paket mit einer portable PostgreSql Datenbank, dem Webserver Jetty und der Anwendung.
+## Portable Version
+Für einen ersten Test der Anwendung gibt es ein vollständiges Paket mit einer portable PostgreSql Datenbank, dem Webserver Jetty und der Anwendung. Dies kann unter den aktuellen Versionen von Windows eingesetzt werden.
+Ein vorgefertiges Paket für Linux ist nicht vorhanden.
 
-Dieses kann in den [Releases](https://github.com/FJuette/Dienstleistungsstundenabrechnung/releases) heruntergeladen:
+Dieses kann in den [Releases](https://github.com/FJuette/Dienstleistungsstundenabrechnung/releases) heruntergeladen.
 
+### Start des Systems 
+In dem Paket finden sich 3 *.bat Dateien.
+* Die "Start Complete Server.bat" startet erst den PostgreSql Server und anschließend den Webserver.
+* Die "Start Database.bat" startet nur den PostgreSql Server
+* Die "Start Webserver.bat" startet Jetty mit der enthaltenen Anwendung
+Normalerweise wird nur die "Start Complete Server.bat" benötigt.
