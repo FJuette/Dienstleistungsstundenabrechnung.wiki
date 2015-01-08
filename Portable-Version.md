@@ -1,5 +1,6 @@
 ## Portable Version
-Für einen ersten Test der Anwendung gibt es ein vollständiges Paket mit einer portable PostgreSql Datenbank, dem Webserver Jetty und der Anwendung. Dies kann unter den aktuellen Versionen von Windows eingesetzt werden.
+Für einen ersten Test der Anwendung gibt es ein vollständiges Paket mit einer portable PostgreSql Datenbank, dem Webserver Jetty und der installierten Anwendung. 
+Dieses kann unter den aktuellen Versionen von Windows ausgeführt werden.
 Ein vorgefertiges Paket für Linux ist nicht vorhanden.
 
 Dieses kann in den [Releases](https://github.com/FJuette/Dienstleistungsstundenabrechnung/releases) heruntergeladen.
