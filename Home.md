@@ -1,5 +1,5 @@
 ## Für welche Szenarien kann ich diese Anwendung einsetzen?
-* Sie sind in einem Verein für die Erfassung und Berechnung der Dienstleistungsstunden verantwortlich und wollen dies vereinfachen
+* Sie sind in einem Verein für die Erfassung und Berechnung von Dienstleistungsstunden verantwortlich und wollen dies vereinfachen
 * Sind sind für die Verwaltung der Vereinsmitglieder verantwortlich und benötigen dafür eine zentrale Anwendung in der die Daten gepflegt werden sollen
 
 ***
