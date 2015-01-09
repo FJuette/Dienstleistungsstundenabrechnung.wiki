@@ -1,9 +1,9 @@
 ## Portable Version
 Für einen ersten Test der Anwendung gibt es ein vollständiges Paket mit einer portable PostgreSql Datenbank, dem Webserver Jetty und der installierten Anwendung. 
 Dieses kann unter den aktuellen Versionen von Windows ausgeführt werden.
-Ein vorgefertiges Paket für Linux ist nicht vorhanden.
+Ein vorgefertigtes Paket für Linux ist nicht vorhanden.
 
-Dieses kann in den [Releases](https://github.com/FJuette/Dienstleistungsstundenabrechnung/releases) heruntergeladen.
+Das Paket kann in den [Releases](https://github.com/FJuette/Dienstleistungsstundenabrechnung/releases) (Portable.Dls.Server.zip) heruntergeladen.
 
 ### Start des Systems 
 In dem Paket finden sich 3 *.bat Dateien.
