@@ -1,2 +1,1 @@
-Für einen schnellen Test der Anwendung gibt es ein fertiges Paket, welches eine portable Version von Postgresql, Jetty und die Anwendung beinhaltet.
-Dieses Paket findet sich in den Relaeses https://github.com/FJuette/Dienstleistungsstundenabrechnung/releases
+ 
